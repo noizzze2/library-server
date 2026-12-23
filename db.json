@@ -1,0 +1,297 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "email": "admin@mail.ru",
+      "password": "123456",
+      "name": "Администратор",
+      "role": "admin"
+    },
+    {
+      "id": "2",
+      "email": "user@mail.ru",
+      "password": "123456",
+      "name": "Иван",
+      "role": "user"
+    },
+    {
+      "name": "Роман",
+      "email": "123m@mail.ru",
+      "password": "123456",
+      "role": "user",
+      "id": "U2SI-f1I89U"
+    },
+    {
+      "name": "Роман",
+      "email": "aaa@mail.ru",
+      "password": "123456",
+      "role": "user",
+      "id": "EMqAQP8w6i8"
+    }
+  ],
+  "books": [
+    {
+      "id": "1",
+      "title": "Война и мир",
+      "author": "Лев Толстой",
+      "genre": "Роман",
+      "year": 1869,
+      "pages": 1225,
+      "description": "Роман-эпопея о русском обществе в эпоху войн против Наполеона.",
+      "status": "available",
+      "ratings": [
+        {
+          "userId": "2",
+          "score": 5
+        }
+      ],
+      "cover": "https://cdn.eksmo.ru/v2/ITD000000001491800/COVER/cover1__w820.jpg"
+    },
+    {
+      "id": "2",
+      "title": "Преступление и наказание",
+      "author": "Фёдор Достоевский",
+      "genre": "Роман",
+      "year": 1866,
+      "pages": 671,
+      "description": "История о бывшем студенте Родионе Раскольникове, который решается на убийство.",
+      "status": "reserved",
+      "ratings": [
+        {
+          "userId": "2",
+          "score": 5
+        }
+      ],
+      "cover": "https://avatars.mds.yandex.net/i?id=4e196a2327ed6729a50461a41f452d6a_l-12752969-images-thumbs&n=13",
+      "reservedBy": "2"
+    },
+    {
+      "id": "3",
+      "title": "Мастер и Маргарита",
+      "author": "Михаил Булгаков",
+      "genre": "Мистика",
+      "year": 1967,
+      "pages": 480,
+      "description": "Дьявол посещает Москву 1930-х годов, переплетая судьбы людей и древние истории.",
+      "status": "reserved",
+      "ratings": [
+        {
+          "userId": "2",
+          "score": 5
+        }
+      ],
+      "reservedBy": "2",
+      "cover": "https://avatars.mds.yandex.net/i?id=12a26b0fb02f8f041403b2ac5bc7c297_l-5286781-images-thumbs&n=13"
+    },
+    {
+      "id": "4",
+      "title": "1984",
+      "author": "Джордж Оруэлл",
+      "genre": "Антиутопия",
+      "year": 1949,
+      "pages": 320,
+      "description": "Мир тотального контроля, слежки и Большого Брата, где правят ложь и страх.",
+      "status": "available",
+      "ratings": [],
+      "cover": "https://content.img-gorod.ru/pim/products/images/b4/6f/0199e97e-a531-7a22-bfdd-9336a20fb46f.jpg"
+    },
+    {
+      "id": "5",
+      "title": "Гарри Поттер и философский камень",
+      "author": "Джоан Роулинг",
+      "genre": "Фэнтези",
+      "year": 1997,
+      "pages": 332,
+      "description": "Мальчик, который выжил, узнает о своем магическом происхождении и отправляется в Хогвартс.",
+      "status": "available",
+      "ratings": [
+        {
+          "userId": "2",
+          "score": 4
+        }
+      ],
+      "cover": "https://avatars.mds.yandex.net/get-mpic/17990003/2a0000019b3e2ceb583b4960c28f11a26c27/orig"
+    },
+    {
+      "id": "6",
+      "title": "Дюна",
+      "author": "Фрэнк Герберт",
+      "genre": "Фантастика",
+      "year": 1965,
+      "pages": 688,
+      "description": "Эпическая история о пустынной планете Арракис, специях и борьбе великих домов.",
+      "status": "available",
+      "ratings": [],
+      "cover": "https://content.img-gorod.ru/pim/products/images/f2/18/0199e9dd-177c-7127-a90d-e0255ecff218.jpg"
+    },
+    {
+      "id": "7",
+      "title": "Метро 2033",
+      "author": "Дмитрий Глуховский",
+      "genre": "Антиутопия",
+      "year": 2005,
+      "pages": 384,
+      "description": "Постапокалиптический мир московского метро, где люди выживают после ядерной войны.",
+      "status": "available",
+      "ratings": [],
+      "cover": "https://content.img-gorod.ru/pim/products/images/99/e6/019d0491-72ee-71ab-aa6e-3dc6208199e6.jpg"
+    },
+    {
+      "id": "8",
+      "title": "Три товарища",
+      "author": "Эрих Мария Ремарк",
+      "genre": "Роман",
+      "year": 1936,
+      "pages": 416,
+      "description": "История о настоящей дружбе и любви на фоне разрушенной послевоенной Германии.",
+      "status": "available",
+      "ratings": [],
+      "cover": "https://content.img-gorod.ru/pim/products/images/10/1d/0190e2dd-e926-7325-adda-3ffaf15e101d.jpg"
+    },
+    {
+      "id": "9",
+      "title": "Шерлок Холмс: Полное собрание",
+      "author": "Артур Конан Дойл",
+      "genre": "Детектив",
+      "year": 1927,
+      "pages": 1200,
+      "description": "Все расследования знаменитого сыщика с Бейкер-стрит и его верного друга доктора Ватсона.",
+      "status": "available",
+      "ratings": [],
+      "cover": "https://avatars.mds.yandex.net/get-mpic/20388130/2a0000019eb69273c6108e118421b4dfb410/orig"
+    },
+    {
+      "id": "10",
+      "title": "451 градус по Фаренгейту",
+      "author": "Рэй Брэдбери",
+      "genre": "Антиутопия",
+      "year": 1953,
+      "pages": 256,
+      "description": "Мир, где книги под запретом, а пожарные сжигают любые дома, где их находят.",
+      "status": "available",
+      "ratings": [],
+      "cover": "https://avatars.mds.yandex.net/get-mpic/4905155/2a000001920bf71626d9fd9ddf88db5fe87a/orig"
+    },
+    {
+      "id": "11",
+      "title": "Отцы и дети",
+      "author": "Иван Тургенев",
+      "genre": "Роман",
+      "year": 1862,
+      "pages": 288,
+      "description": "Конфликт поколений и столкновение взглядов на фоне реформ XIX века.",
+      "status": "available",
+      "ratings": [],
+      "cover": "https://content.img-gorod.ru/pim/products/images/50/52/0190aa3f-b9a1-7eaf-973f-c9dcee425052.jpg"
+    },
+    {
+      "id": "12",
+      "title": "Убийство в «Восточном экспрессе»",
+      "author": "Агата Кристи",
+      "genre": "Детектив",
+      "year": 1934,
+      "pages": 288,
+      "description": "Эркюль Пуаро расследует убийство в застрявшем поезде, где каждый пассажир — подозреваемый.",
+      "status": "available",
+      "ratings": [],
+      "cover": "https://content.img-gorod.ru/pim/products/images/c4/e7/018f5f0f-0766-735b-95b6-c6c7769fc4e7.jpg"
+    },
+    {
+      "id": "13",
+      "title": "Хоббит, или Туда и обратно",
+      "author": "Дж. Р. Р. Толкин",
+      "genre": "Фэнтези",
+      "year": 1937,
+      "pages": 310,
+      "description": "Бильбо Бэггинс отправляется в опасное путешествие с гномами и волшебником Гэндальфом.",
+      "status": "available",
+      "ratings": [],
+      "cover": "https://content.img-gorod.ru/pim/products/images/7f/09/019f023e-6ecb-71d9-9728-40bfa76a7f09.jpg"
+    },
+    {
+      "id": "14",
+      "title": "Солярис",
+      "author": "Станислав Лем",
+      "genre": "Фантастика",
+      "year": 1961,
+      "pages": 224,
+      "description": "Ученые пытаются понять разумную планету-океан, которая отражает их страхи и воспоминания.",
+      "status": "available",
+      "ratings": [],
+      "cover": "https://avatars.mds.yandex.net/get-mpic/15332119/2a000001949a6fc62d7690f989da8cf85ac6/orig"
+    },
+    {
+      "id": "15",
+      "title": "Идиот",
+      "author": "Фёдор Достоевский",
+      "genre": "Роман",
+      "year": 1869,
+      "pages": 640,
+      "description": "История о благородном человеке, который оказывается в жестоком и корыстном мире.",
+      "status": "available",
+      "ratings": [],
+      "cover": "https://content.img-gorod.ru/pim/products/images/83/6b/0199ead4-f425-79b1-9889-44d5b543836b.jpg"
+    },
+    {
+      "id": "16",
+      "title": "Оно",
+      "author": "Стивен Кинг",
+      "genre": "Мистика",
+      "year": 1986,
+      "pages": 1138,
+      "description": "Дети сталкиваются с древним злом, принимающим облик клоуна Пеннивайза.",
+      "status": "reserved",
+      "ratings": [],
+      "cover": "https://imo02.my-shop.ru/products142/1419752/cover.jpg/500-0"
+    },
+    {
+      "id": "17",
+      "title": "Цветы для Элджернона",
+      "author": "Дэниел Киз",
+      "genre": "Фантастика",
+      "year": 1966,
+      "pages": 320,
+      "description": "История умственно отсталого человека, который становится гением после эксперимента.",
+      "status": "available",
+      "ratings": [],
+      "cover": "https://content.img-gorod.ru/pim/products/images/48/ee/019390ff-2c33-7034-b8d2-f043316448ee.jpg"
+    },
+    {
+      "id": "18",
+      "title": "Тень горы",
+      "author": "Грегори Дэвид Робертс",
+      "genre": "Роман",
+      "year": 2015,
+      "pages": 864,
+      "description": "Продолжение приключений австралийца в Индии, полное опасностей и философии.",
+      "status": "available",
+      "ratings": [],
+      "cover": "https://avatars.mds.yandex.net/get-mpic/5240772/2a0000018ae29c9ae31b551f47f61f326506/orig"
+    },
+    {
+      "id": "19",
+      "title": "Десять негритят",
+      "author": "Агата Кристи",
+      "genre": "Детектив",
+      "year": 1939,
+      "pages": 272,
+      "description": "Десять незнакомцев оказываются на острове, где их одного за другим настигает смерть.",
+      "status": "available",
+      "ratings": [],
+      "cover": "https://content.img-gorod.ru/pim/products/images/6b/d0/0193a837-f287-7ae3-9898-5f620f526bd0.jpg"
+    },
+    {
+      "id": "20",
+      "title": "Облачный атлас",
+      "author": "Дэвид Митчелл",
+      "genre": "Фантастика",
+      "year": 2004,
+      "pages": 720,
+      "description": "Шесть взаимосвязанных историй, разворачивающихся в разные эпохи от XIX века до постапокалипсиса.",
+      "status": "available",
+      "ratings": [],
+      "cover": "https://i2016.otzovik.com/2016/05/04/3302284/img/85452725.png"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
