@@ -2,8 +2,7 @@
   "name": "library-server",
   "version": "1.0.0",
   "scripts": {
-    "start": "json-server --watch db.json --port $PORT --cors"
-  },
+    "start": "json-server --watch db.json --port $PORT --host 0.0.0.0 --cors"  },
   "dependencies": {
     "json-server": "^0.17.4"
   }
